@@ -1,5 +1,6 @@
 const lottoNumbersContainer = document.getElementById('lotto-numbers');
 const generateBtn = document.getElementById('generate-btn');
+const themeToggleBtn = document.getElementById('theme-toggle-btn');
 
 const generateLottoNumbers = () => {
     const numbers = new Set();
@@ -23,7 +24,12 @@ const handleClick = () => {
     displayNumbers(numbers);
 };
 
+const toggleTheme = () => {
+    document.body.classList.toggle('dark-theme');
+};
+
 generateBtn.addEventListener('click', handleClick);
+themeToggleBtn.addEventListener('click', toggleTheme);
 
 // Initial generation
 handleClick();
