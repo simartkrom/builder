@@ -1,0 +1,22 @@
+{
+  "name": "discord",
+  "version": "0.0.1",
+  "description": "Discord bot integration for Claude Code - chat with Claude through Discord",
+  "author": "simartkrom",
+  "homepage": "https://github.com/simartkrom/builder",
+  "repository": "https://github.com/simartkrom/builder",
+  "commands": "commands/",
+  "skills": "skills/",
+  "agents": "agents/",
+  "mcpServers": ".mcp.json",
+  "user_config": {
+    "discord_token": {
+      "required": true,
+      "title": "Discord Bot Token"
+    },
+    "discord_channel_id": {
+      "required": false,
+      "title": "Default Discord Channel ID"
+    }
+  }
+}

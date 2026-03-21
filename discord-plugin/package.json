@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-discord-plugin",
+  "version": "0.0.1",
+  "description": "Discord bot integration plugin for Claude Code",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "discord.js": "^14.16.3"
+  }
+}

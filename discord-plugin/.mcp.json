@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "discord-bot": {
+      "command": "node",
+      "args": ["src/mcp-server.mjs"],
+      "env": {
+        "DISCORD_BOT_TOKEN": "${user_config.discord_token}",
+        "DISCORD_CHANNEL_ID": "${user_config.discord_channel_id}"
+      }
+    }
+  }
+}
